@@ -1,0 +1,10 @@
+Validation_Check,Issues_Found,Status
+Missing Values,0,PASS
+Duplicate Patient IDs,0,PASS
+Invalid Age,0,PASS
+Invalid Dosage,0,PASS
+Invalid Treatment Duration,0,PASS
+Invalid Cholesterol,0,PASS
+Invalid Blood Pressure Format,0,PASS
+Invalid Gender,0,PASS
+Invalid Readmission,0,PASS

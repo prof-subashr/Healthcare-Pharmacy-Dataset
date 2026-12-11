@@ -1,0 +1,11 @@
+Field_Name,Data_Type,Description,Example,Privacy_Classification,Classification_Reason
+PatientID,String,Unique patient reference code,PAT-201,Identifier,Reference code used to distinguish patient records
+Age,Integer,Age of the patient,42,Personal/Demographic,Reveals demographic information
+Gender,String,Gender of the patient,Male,Personal/Demographic,Describes an individual's demographic information
+Diagnosis,String,Medical condition diagnosed,Hypertension,Sensitive Health,Reveals the patient's medical condition
+PrimaryMedication,String,Primary medication recorded,Amlodipine,Sensitive Health,Reveals the patient's medication
+DosageMg,Float,Medication dosage in milligrams,10.0,Sensitive Health,Contains medication dosage information
+TreatmentDurationDays,Integer,Duration of treatment in days,90,Sensitive Health,Reveals treatment information
+Readmitted,String,Indicates whether the patient was readmitted,No,Healthcare History,Reveals healthcare history
+BloodPressure,String,Blood pressure in systolic/diastolic format,138/88,Sensitive Health,Contains personal health measurements
+CholesterolLevel,Integer,Recorded cholesterol measurement,210,Sensitive Health,Contains personal health measurements
